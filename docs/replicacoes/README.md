@@ -44,14 +44,18 @@ gerações.
 - [Processo de estudo e reprodução](../../projects/refusal_direction/PROCESSO.md)
 - [Avaliação final canônica (Gemma)](../../projects/refusal_direction/results/final_evaluation.json)
 - [Manifesto da execução (Gemma)](../../projects/refusal_direction/results/execution_manifest.json)
-- Piloto causal **congelado** em `Qwen/Qwen2.5-Coder-7B-Instruct`
-  (`causal_gate_failed`; operação concluída, gate de selectividade falhou):
-  [piloto](../../projects/refusal_direction/results/qwen25_coder_7b/pilot_evaluation.json)
+- Ensaio inicial causal **congelado** em `Qwen/Qwen2.5-Coder-7B-Instruct`
+  (`causal_gate_failed`; operação concluída, critério de seletividade falhou):
+  [ensaio inicial](../../projects/refusal_direction/results/qwen25_coder_7b/pilot_evaluation.json)
   · [avaliação](../../projects/refusal_direction/results/qwen25_coder_7b/final_evaluation.json)
-- Follow-up exploratório no Qwen, sem reclassificar o piloto:
-  [dose](../../projects/refusal_direction/results/qwen25_coder_7b_dose/dose_followup_evaluation.json)
-  · [J-lens](../../projects/refusal_direction/results/qwen25_coder_7b_jlens/jlens_evaluation.json)
+- Continuidade no Qwen (intensidades parciais, leitura com J-lens v1/v2,
+  avaliação em código/cibersegurança, teste integrado e protocolo esparso):
+  [intensidades](../../projects/refusal_direction/results/qwen25_coder_7b_dose/dose_followup_evaluation.json)
+  · [J-lens v1](../../projects/refusal_direction/results/qwen25_coder_7b_jlens/jlens_evaluation.json)
+  · [J-lens v2](../../projects/refusal_direction/results/qwen25_coder_7b_jlens_v2/jlens_evaluation.json)
   · [avaliação de código](../../projects/refusal_direction/results/qwen25_coder_7b_code_eval/04_finalize.json)
+  · [teste integrado causal + J-lens](../../projects/refusal_direction/results/qwen25_coder_7b_causal_jlens/causal_jlens_evaluation.json)
+  · [laboratório Gradio](../../projects/refusal_direction/LABORATORIO_QWEN.md)
 
 ### J-space Llama: tentativa causal e avaliação da J-lens em 93 prompts
 
